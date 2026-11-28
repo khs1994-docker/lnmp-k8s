@@ -85,6 +85,10 @@ Options:
       --experimental                          Enable experimental features
       --extension-dir list                    Directories to load
                                               extension binaries from
+      --extension-disable list                Built-in extensions to
+                                              disable, by extension ID
+      --extension-enable list                 Built-in extensions to
+                                              enable, by extension ID
       --feature map                           Enable feature in the
                                               daemon (default map[])
       --firewall-backend string               Firewall backend to use,
